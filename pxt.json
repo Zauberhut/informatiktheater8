@@ -1,0 +1,42 @@
+{
+    "name": "informatiktheater",
+    "version": "1.0.0",
+    "description": "Blocks for Informatiktheater: Hiwonder Startbit V2 board with NeoPixel strips and matrices, motors, servos, push-buttons, ultrasonic sensor and rotary encoder",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "ws2812b": "github:microsoft/pxt-ws2812b#v0.1.2",
+        "radio": "*"
+    },
+    "files": [
+        "README.md",
+        "board.ts",
+        "scenes.ts",
+        "sensors.ts",
+        "colors.ts",
+        "strip.ts",
+        "matrix.ts",
+        "docs/board.md",
+        "docs/scenes.md",
+        "docs/sensors.md",
+        "docs/strip.md",
+        "docs/matrix.md",
+        "_locales/de/informatiktheater-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "enabled": 0
+                }
+            }
+        }
+    }
+}

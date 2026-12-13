@@ -1,0 +1,21 @@
+{
+    "{id:category}Informatiktheater": "Informatiktheater",
+    "{id:category}Matrix": "Matrix",
+    "{id:category}NeoPixel strip": "NeoPixel Stripe",
+    "{id:category}Scenes": "Szenen",
+    "{id:category}Sensors": "Sensoren",
+    "{id:group}Battery": "Batterie",
+    "{id:group}Colors": "Farben",
+    "{id:group}Control": "Steuerung",
+    "{id:group}Features": "Funktionen",
+    "{id:group}Info": "Information",
+    "{id:group}Motors": "Motoren",
+    "{id:group}Push-button": "Taster",
+    "{id:group}Radio": "Funk",
+    "{id:group}Rotary encoder": "Drehknopf",
+    "{id:group}Scene": "Szene",
+    "{id:group}Servos": "Servomotoren",
+    "{id:group}Setup": "Einrichtung",
+    "{id:group}Show": "Vorstellung",
+    "{id:group}Ultrasonic": "Ultraschall"
+}
