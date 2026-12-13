@@ -1,7 +1,7 @@
 /**
  * LED matrices made of NeoPixels.
  */
-//% weight=106 color=#7048e8 icon="\uf00a" block="Matrix"
+//% weight=106 color=#3a4cf7 icon="\uf00a" block="Matrix"
 //% groups='["Setup","Features","Colors"]'
 namespace informatiktheaterMatrix {
 
