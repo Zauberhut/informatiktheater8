@@ -1,7 +1,7 @@
 /**
  * Scenes of a show. Every scene has a number from 1 to 99 and is programmed on its own.
  */
-//% weight=109 color=#c92a2a icon="\uf008" block="Scenes"
+//% weight=109 color=#3a4cf7 icon="\uf008" block="Scenes"
 //% groups='["Scene","Control","Info","Show","Radio"]'
 namespace informatiktheaterScenes {
 
