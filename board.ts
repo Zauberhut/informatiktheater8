@@ -1,7 +1,7 @@
 /**
  * Blocks for the Hiwonder Startbit V2 expansion board and its peripherals.
  */
-//% weight=110 color=#3a4cf7 icon="\uf0eb" block="Informatiktheater"
+//% weight=110 color=#3a4cf7 icon="\uf0eb" block="Stage Board" block.loc.de="Informatiktheater"
 //% groups='["Battery","Motors","Servos"]'
 namespace informatiktheater {
 
